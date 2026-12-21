@@ -237,6 +237,29 @@ html[data-theme="2"] :focus-visible{outline:2.5px solid var(--l1);outline-offset
   html[data-theme="2"] *{transition:none!important;transform:none!important}
 }
 
+
+/* Theme 2 Round-2 Micro-Polish (Spacing, Sticky Offset, Shadow Breathing Room, Alignment) */
+html[data-theme="2"] main :is(h1,h2,h3,h4,.sh){scroll-margin-top:5.25rem}
+html[data-theme="2"] .ckg,html[data-theme="2"] .radl,html[data-theme="2"] .og{gap:.7rem}
+html[data-theme="2"] .stp{gap:.52rem;padding:5px 6px 9px}
+html[data-theme="2"] .sp.on{background:#18181b;color:var(--yl);box-shadow:3px 3px 0 var(--l1)}
+html[data-theme="2"] .sp.on.dn{background:#18181b;color:#6ee7b7;box-shadow:3px 3px 0 #18181b}
+html[data-theme="2"] .kp{display:flex;flex-direction:column}
+html[data-theme="2"] .kp>.xs:last-child{margin-top:.15rem}
+html[data-theme="2"] .kpb{flex-shrink:0}
+html[data-theme="2"] .bw{height:9px;border:1.5px solid #18181b;background:#fff;border-radius:999px}
+html[data-theme="2"] .bfl{height:100%;border-radius:999px}
+html[data-theme="2"] .bm{top:-4px;height:14px;width:2.5px;background:#18181b;border-radius:99px}
+html[data-theme="2"] .st.sg{background:#a7f3d0;color:#064e3b;border-color:#18181b}
+html[data-theme="2"] .st.sm{background:#fef08a;color:#713f12;border-color:#18181b}
+html[data-theme="2"] .st.sr2{background:#fecdd3;color:#881337;border-color:#18181b}
+html[data-theme="2"] .st.sn{background:#e4e4e7;color:#18181b;border-color:#18181b}
+html[data-theme="2"] .dgd summary{margin-top:.2rem;transition:color .12s ease}
+html[data-theme="2"] .dgd summary:hover{color:#2563eb}
+html[data-theme="2"] .tw{scrollbar-width:thin;scrollbar-color:#18181b #fffdf2}
+html[data-theme="2"] .lkh{top:3.85rem}
+html[data-theme="2"] .pr p{line-height:1.7}
+
 /* 3 · KAMPÜS — Yumuşak Heykelsi Bento / Öğrenme Platformu */
 html[data-theme="3"]{--bg:#ebf3f5;--ink:#132a2e;--muted:#486369;--ac:#0d7a7a;--ac-bg:#e2f2f2;--ok:#047857;--ok-bg:#dcfce7;--l1:#0369a1;--l1-bg:#e0f2fe;--l2:#6d28d9;--l2-bg:#ede9fe;--l3:#047857;--l3-bg:#d1fae5;--lx:#b45309;--lx-bg:#fef3c7;--fd:'Fraunces',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif}
 html[data-theme="3"] body{background:radial-gradient(1100px 520px at 15% -8%,#d7f0f2,transparent 60%),radial-gradient(900px 480px at 90% 10%,#e9e4f8,transparent 58%),#ebf3f5;background-attachment:fixed;color:var(--ink);font-family:var(--fb)}
